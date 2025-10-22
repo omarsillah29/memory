@@ -1,0 +1,7 @@
+{
+  "name": "memory/game",
+  "autoload":{
+    "psr-4": { "Memory\\Src\\": "src/" }
+  },
+  "require": {}
+}
